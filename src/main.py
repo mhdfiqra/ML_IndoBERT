@@ -15,7 +15,7 @@ def run(file_path: str):
     ratio, status = compute_risk(predictions, WARNING_THRESHOLD, ALERT_THRESHOLD)
 
     print("====================================")
-    print(f"Total Kandidat Tweet: {len(df_filtered)}")
+    print(f"Total Tweet: {len(df_filtered)}")
     print(f"Persentase Ajakan Demo: {ratio:.2f}")
     print(f"STATUS DETEKSI DINI: {status}")
     print("====================================")
